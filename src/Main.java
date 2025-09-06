@@ -12,7 +12,7 @@ public class Main {
         } else if (currency.equals("eur")) {
             System.out.println("On August 6th 2025, " + rub + " rubles equals to " + rubToEur(rub) + " EUR");
         } else if (currency.equals("sgd")) {
-            System.out.println("On August 6th 2025, " + rub + " rubles equals to " + rubToSgd(rub) + " SGD");;
+            System.out.println("On August 6th 2025, " + rub + " rubles equals to " + rubToSgd(rub) + " SGD");
         } else {
             System.out.println("Incorrect value!");
         }
